@@ -2,10 +2,32 @@ package com.example.shoppinglist.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+val PinkPrimary = Color(0xFFE91E63)
+val PinkOnPrimary = Color(0xFFFFFFFF)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val PinkSecondary = Color(0xFFF48FB1)
+val PinkOnSecondary = Color(0xFF000000)
+
+val LightBackground = Color(0xFFF5F5F5)
+val LightOnBackground = Color(0xFF000000)
+val LightSurface = Color(0xFFFFFFFF)
+val LightOnSurface = Color(0xFF000000)
+
+val PinkPrimaryContainer = Color(0xFFF8BBD0)
+val PinkOnPrimaryContainer = Color(0xFF3B001C)
+val PinkSecondaryContainer = Color(0xFFFCE4EC)
+val PinkOnSecondaryContainer = Color(0xFF2C001F)
+
+val DarkPrimary = Color(0xFFAD1457)
+val DarkOnPrimary = Color(0xFFFFFFFF)
+
+val DarkBackground = Color(0xFF000000)
+val DarkOnBackground = Color(0xFFE6E1E5)
+
+val DarkSurface = Color(0xFF1C1C1C)
+val DarkOnSurface = Color(0xFFE6E1E5)
+
+val DarkPrimaryContainer = Color(0xFF880E4F)
+val DarkOnPrimaryContainer = Color(0xFFF8BBD0)
+val DarkSecondaryContainer = Color(0xFF4A0D30)
+val DarkOnSecondaryContainer = Color(0xFFFCE4EC)
